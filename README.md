@@ -160,7 +160,7 @@ graph TD
    git add .
    git commit -m "Initial commit: mealmind ADK agent"
    git branch -M main
-   git remote add origin https://github.com/Apauk/mealmind.git
+   git remote add origin https://github.com/<your-username>/mealmind.git
    git push -u origin main
    ```
 
